@@ -51,7 +51,11 @@ _DIMENSIONS_RE = re.compile(
     re.I,
 )
 _PROMO_RE = re.compile(
-    r"^\s*\d+(?:\.\d+)?\s*%\s*off\b|\bout of stock\b|^\s*(?:add to cart|buy now|shop now|view cart|notify me|sold out)\s*$",
+    r"\bregular price\b"
+    r"|\bnow\s*(?:rs\.?|inr|₹|\$|€|£)\s*[\d,]"
+    r"|^\s*\d+(?:\.\d+)?\s*%\s*off\b"
+    r"|\bout of stock\b"
+    r"|^\s*(?:add to cart|buy now|shop now|view cart|notify me|sold out)\s*$",
     re.I,
 )
 _GENERIC_RE = re.compile(

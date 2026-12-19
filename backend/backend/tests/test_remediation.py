@@ -214,6 +214,23 @@ async def test_catalogue_cleanup_plan_apply_rollback(tmp_path):
         await engine.dispose()
 
 
+def test_junk_title_rules_cover_scraped_promo_text():
+    from app.modules.products.quality import junk_title_reason
+
+    for name in (
+        "Blazer Jacket - Chipko Didi On Ikat (Green) Regular price Rs. 2,400 now Rs. 2,099 Sale",
+        "Boiler Suit - Ikat Blue feat. Democracy Cat Regular price Rs. 3,000",
+        "15% OFF",
+        "20% OFF Out of Stock",
+        "10 x 12 Cm",
+        "22 x 8 cm",
+        "1020",
+    ):
+        assert junk_title_reason(name), name
+    for name in ("Blue Kurta", "Attar", "Filter Coffee Wide-Leg Pleated Pant", "AAINA"):
+        assert junk_title_reason(name) is None, name
+
+
 def test_shared_external_url_validator():
     assert is_safe_external_url("https://brand.example/products/x")
     assert is_safe_external_url("http://brand.example")
