@@ -105,6 +105,8 @@ export function getStoredToken(): string | null {
 }
 
 export function setStoredToken(token: string | null) {
+  // A different identity must never read another session's cached responses.
+  clearApiCache();
   try {
     if (token) localStorage.setItem(TOKEN_KEY, token);
     else localStorage.removeItem(TOKEN_KEY);
@@ -132,14 +134,26 @@ function isAuthAttempt(path: string): boolean {
   return path.startsWith('/auth/login') || path.startsWith('/auth/register');
 }
 
-async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
-  const headers = new Headers(init.headers);
-  if (!headers.has('Accept')) headers.set('Accept', 'application/json');
-  if (init.body && !headers.has('Content-Type')) headers.set('Content-Type', 'application/json');
-  const token = getStoredToken();
-  if (token && !headers.has('Authorization')) {
-    headers.set('Authorization', `Bearer ${token}`);
-  }
+/* ============ GET dedupe + short-lived cache (QA-32) ============ */
+
+const GET_CACHE_TTL_MS = 10_000;
+const GET_CACHE_MAX_ENTRIES = 100;
+const getResponseCache = new Map<string, { text: string; expiresAt: number }>();
+const getInFlight = new Map<string, Promise<string>>();
+let cacheGeneration = 0;
+
+/** Drop every cached/in-flight GET. Called on mutations and token changes. */
+export function clearApiCache(): void {
+  cacheGeneration += 1;
+  getResponseCache.clear();
+  getInFlight.clear();
+}
+
+function parseText<T>(text: string): T {
+  return (text ? JSON.parse(text) : undefined) as T;
+}
+
+async function fetchText(path: string, init: RequestInit, headers: Headers, token: string | null): Promise<string> {
   let resp: Response;
   try {
     resp = await fetch(`${API_BASE}${path}`, { ...init, headers });
@@ -173,8 +187,56 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
     }
     throw new ApiError(detail, resp.status, code, details);
   }
-  if (resp.status === 204) return undefined as T;
-  return resp.json() as Promise<T>;
+  if (resp.status === 204) return '';
+  return resp.text();
+}
+
+async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
+  const method = (init.method || 'GET').toUpperCase();
+  const headers = new Headers(init.headers);
+  if (!headers.has('Accept')) headers.set('Accept', 'application/json');
+  if (init.body && !headers.has('Content-Type')) headers.set('Content-Type', 'application/json');
+  const token = getStoredToken();
+  if (token && !headers.has('Authorization')) {
+    headers.set('Authorization', `Bearer ${token}`);
+  }
+
+  // Only idempotent GET reads are deduped/cached. Mutations always hit the
+  // network and invalidate cached reads so the next view sees fresh data.
+  if (method !== 'GET' || init.signal) {
+    if (method !== 'GET') clearApiCache();
+    return parseText<T>(await fetchText(path, init, headers, token));
+  }
+
+  const key = `${path}\u0000${headers.get('Authorization') ?? ''}`;
+  const cached = getResponseCache.get(key);
+  if (cached) {
+    if (cached.expiresAt > Date.now()) return parseText<T>(cached.text);
+    getResponseCache.delete(key);
+  }
+
+  const generation = cacheGeneration;
+  let pending = getInFlight.get(key);
+  if (!pending) {
+    const created = fetchText(path, init, headers, token);
+    getInFlight.set(key, created);
+    // A failed request must never stay registered as in-flight.
+    created
+      .catch(() => undefined)
+      .finally(() => {
+        if (getInFlight.get(key) === created) getInFlight.delete(key);
+      });
+    pending = created;
+  }
+  const text = await pending;
+  if (text && generation === cacheGeneration) {
+    if (getResponseCache.size >= GET_CACHE_MAX_ENTRIES) {
+      const oldest = getResponseCache.keys().next().value;
+      if (oldest !== undefined) getResponseCache.delete(oldest);
+    }
+    getResponseCache.set(key, { text, expiresAt: Date.now() + GET_CACHE_TTL_MS });
+  }
+  return parseText<T>(text);
 }
 
 function qs(params: Record<string, unknown>): string {
