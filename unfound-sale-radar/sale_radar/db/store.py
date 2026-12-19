@@ -536,7 +536,9 @@ class RadarStore:
     def get_latest_scan(self) -> Optional[dict[str, Any]]:
         with self._lock:
             row = self._conn.execute(
-                "SELECT * FROM scan_runs ORDER BY started_at DESC LIMIT 1"
+                # started_at has second precision, so two scans started in the
+                # same second tie; rowid breaks the tie in favour of the newest.
+                "SELECT * FROM scan_runs ORDER BY started_at DESC, rowid DESC LIMIT 1"
             ).fetchone()
         return dict(row) if row else None
 
