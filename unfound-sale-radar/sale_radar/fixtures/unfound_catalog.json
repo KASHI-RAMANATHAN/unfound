@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.0",
+  "source": "UNFOUND Intelligence Engine Export",
+  "brands": [
+    {
+      "brand_id": "brand_neelam_loom",
+      "name": "Neelam Loom Studio",
+      "slug": "neelam-loom-studio",
+      "official_website": "https://neelamloom.in",
+      "category": "Apparel",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "latitude": 26.9124,
+      "longitude": 75.7873,
+      "craft_heritage": "Natural indigo & handspun Chanderi weaving",
+      "verified_by_unfound": true
+    },
+    {
+      "brand_id": "brand_amaraa",
+      "name": "Amaraa Perfumery",
+      "slug": "amaraa-perfumery",
+      "official_website": "https://amaraaperfumery.in",
+      "category": "Fragrance",
+      "city": "New Delhi",
+      "state": "Delhi",
+      "latitude": 28.6139,
+      "longitude": 77.2090,
+      "craft_heritage": "Kannauj copper-deg hydro-distilled botanical extraits",
+      "verified_by_unfound": true
+    },
+    {
+      "brand_id": "brand_morad_brass",
+      "name": "Morad Architectural Brass",
+      "slug": "morad-architectural-brass",
+      "official_website": "https://moradbrass.in",
+      "category": "Lighting",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "latitude": 19.0760,
+      "longitude": 72.8777,
+      "craft_heritage": "Hand-spun solid brass luminaires from Moradabad artisans",
+      "verified_by_unfound": true
+    },
+    {
+      "brand_id": "brand_bhaskara",
+      "name": "Bhaskara Estate Roasters",
+      "slug": "bhaskara-estate-roasters",
+      "official_website": "https://bhaskararoasters.in",
+      "category": "Specialty Coffee",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "craft_heritage": "Shade-grown single-estate Chikmagalur & Araku microlots",
+      "verified_by_unfound": true
+    },
+    {
+      "brand_id": "brand_kolha",
+      "name": "Kolha Leatherworks",
+      "slug": "kolha-leatherworks",
+      "official_website": "https://kolhaleather.in",
+      "category": "Accessories",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "latitude": 18.5204,
+      "longitude": 73.8567,
+      "craft_heritage": "Vegetable-tanned full-grain saddle leather ateliers",
+      "verified_by_unfound": true
+    },
+    {
+      "brand_id": "brand_bagru_craft",
+      "name": "Bagru Craft Collective",
+      "slug": "bagru-craft-collective",
+      "official_website": "https://bagrucollective.in",
+      "category": "Home Textiles",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "latitude": 26.8142,
+      "longitude": 75.5469,
+      "craft_heritage": "Dabu mud-resist & madder root hand-block printing",
+      "verified_by_unfound": true
+    },
+    {
+      "brand_id": "brand_vanya_dye",
+      "name": "Vanya Loom & Dye",
+      "slug": "vanya-loom-dye",
+      "official_website": "https://vanyaloom.in",
+      "category": "Apparel",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "latitude": 23.0225,
+      "longitude": 72.5714,
+      "craft_heritage": "Kora cotton contemporary silhouettes",
+      "verified_by_unfound": true
+    },
+    {
+      "brand_id": "brand_kochi_loom",
+      "name": "Kochi Spice & Loom",
+      "slug": "kochi-spice-loom",
+      "official_website": "https://kochispiceloom.in",
+      "category": "Home Textiles",
+      "city": "Kochi",
+      "state": "Kerala",
+      "latitude": 9.9312,
+      "longitude": 76.2673,
+      "craft_heritage": "Balaramapuram unbleached handloom table linen",
+      "verified_by_unfound": true
+    }
+  ],
+  "products": [
+    {
+      "product_id": "prod_neelam_chanderi_01",
+      "brand_id": "brand_neelam_loom",
+      "title": "Indigo Chanderi Handloom Overshirt",
+      "category": "Apparel",
+      "official_product_url": "https://neelamloom.in/products/indigo-chanderi-handloom-overshirt",
+      "official_image_url": "/src/assets/images/product_handloom_kurta_1797258656477.jpg",
+      "currency": "INR",
+      "sku": "NLS-CHN-014",
+      "snapshot_filename": "neelam_chanderi_overshirt.html",
+      "historical_prices": [
+        { "price": 4800, "original_price": 4800, "observed_at": "2026-10-15T10:00:00+00:00", "notes": "Baseline full retail" },
+        { "price": 4800, "original_price": 4800, "observed_at": "2026-11-01T10:00:00+00:00", "notes": "Baseline full retail" },
+        { "price": 4800, "original_price": 4800, "observed_at": "2026-11-20T10:00:00+00:00", "notes": "Baseline full retail" },
+        { "price": 4500, "original_price": 4800, "observed_at": "2026-12-01T10:00:00+00:00", "notes": "Early winter markdown" }
+      ]
+    },
+    {
+      "product_id": "prod_amaraa_oud_02",
+      "brand_id": "brand_amaraa",
+      "title": "Oud & Kashmiri Saffron Extrait 50ml",
+      "category": "Fragrance",
+      "official_product_url": "https://amaraaperfumery.in/products/oud-saffron-extrait-50ml",
+      "official_image_url": "/src/assets/images/product_attar_perfume_1797258656586.jpg",
+      "currency": "INR",
+      "sku": "AMR-EXT-050",
+      "snapshot_filename": "amaraa_oud_saffron.html",
+      "historical_prices": [
+        { "price": 5400, "original_price": 5400, "observed_at": "2026-10-10T09:00:00+00:00", "notes": "Baseline full retail" },
+        { "price": 5400, "original_price": 5400, "observed_at": "2026-11-05T09:00:00+00:00", "notes": "Baseline full retail" },
+        { "price": 5400, "original_price": 5400, "observed_at": "2026-12-02T09:00:00+00:00", "notes": "Baseline full retail" }
+      ]
+    },
+    {
+      "product_id": "prod_morad_lamp_03",
+      "brand_id": "brand_morad_brass",
+      "title": "Spun Brass Dome Table Lamp",
+      "category": "Lighting",
+      "official_product_url": "https://moradbrass.in/products/spun-brass-dome-table-lamp",
+      "official_image_url": "/src/assets/images/product_brass_lamp_1797258654099.jpg",
+      "currency": "INR",
+      "sku": "MAB-DME-201",
+      "snapshot_filename": "morad_brass_lamp.html",
+      "historical_prices": [
+        { "price": 8200, "original_price": 8200, "observed_at": "2026-10-12T12:00:00+00:00", "notes": "Baseline studio price" },
+        { "price": 8200, "original_price": 8200, "observed_at": "2026-11-12T12:00:00+00:00", "notes": "Baseline studio price" },
+        { "price": 7900, "original_price": 8200, "observed_at": "2026-12-05T12:00:00+00:00", "notes": "Minor seasonal adjustment" }
+      ]
+    },
+    {
+      "product_id": "prod_bhaskara_coffee_04",
+      "brand_id": "brand_bhaskara",
+      "title": "Araku Valley Single-Estate Reserve (250g)",
+      "category": "Specialty Coffee",
+      "official_product_url": "https://bhaskararoasters.in/products/araku-valley-reserve-250g",
+      "official_image_url": "/src/assets/images/product_filter_coffee_1797258658049.jpg",
+      "currency": "INR",
+      "sku": "BHK-ARK-250",
+      "snapshot_filename": "bhaskara_araku_coffee.html",
+      "historical_prices": [
+        { "price": 780, "original_price": 780, "observed_at": "2026-10-20T08:00:00+00:00", "notes": "Harvest batch price" },
+        { "price": 780, "original_price": 780, "observed_at": "2026-11-15T08:00:00+00:00", "notes": "Harvest batch price" },
+        { "price": 780, "original_price": 780, "observed_at": "2026-12-01T08:00:00+00:00", "notes": "Harvest batch price" }
+      ]
+    },
+    {
+      "product_id": "prod_kolha_tote_05",
+      "brand_id": "brand_kolha",
+      "title": "Vegetable-Tanned Saddle Work Tote",
+      "category": "Accessories",
+      "official_product_url": "https://kolhaleather.in/products/vegetable-tanned-saddle-tote",
+      "official_image_url": "/src/assets/images/product_leather_tote_1797258658570.jpg",
+      "currency": "INR",
+      "sku": "KLW-TOT-088",
+      "snapshot_filename": "kolha_saddle_tote.html",
+      "historical_prices": [
+        { "price": 7600, "original_price": 7600, "observed_at": "2026-10-18T11:00:00+00:00", "notes": "Standard atelier price" },
+        { "price": 7600, "original_price": 7600, "observed_at": "2026-11-18T11:00:00+00:00", "notes": "Standard atelier price" },
+        { "price": 7600, "original_price": 7600, "observed_at": "2026-12-06T11:00:00+00:00", "notes": "Standard atelier price" }
+      ]
+    },
+    {
+      "product_id": "prod_bagru_throw_06",
+      "brand_id": "brand_bagru_craft",
+      "title": "Bagru Madder & Indigo Block-Print Throw",
+      "category": "Home Textiles",
+      "official_product_url": "https://bagrucollective.in/products/madder-indigo-block-throw",
+      "official_image_url": "/src/assets/images/product_blockprint_throw_1797258658523.jpg",
+      "currency": "INR",
+      "sku": "BCC-THR-031",
+      "snapshot_filename": "bagru_madder_throw.html",
+      "historical_prices": [
+        { "price": 3900, "original_price": 3900, "observed_at": "2026-10-08T10:00:00+00:00", "notes": "Full craft price" },
+        { "price": 3900, "original_price": 3900, "observed_at": "2026-11-08T10:00:00+00:00", "notes": "Full craft price" },
+        { "price": 3900, "original_price": 3900, "observed_at": "2026-12-04T10:00:00+00:00", "notes": "Full craft price" }
+      ]
+    },
+    {
+      "product_id": "prod_vanya_kurta_07",
+      "brand_id": "brand_vanya_dye",
+      "title": "Kora Cotton Pintuck Kurta",
+      "category": "Apparel",
+      "official_product_url": "https://vanyaloom.in/products/kora-cotton-pintuck-kurta",
+      "official_image_url": "",
+      "currency": "INR",
+      "sku": "VLD-KRT-109",
+      "snapshot_filename": "suspicious_inflated_kurta.html",
+      "historical_prices": [
+        { "price": 2600, "original_price": 2600, "observed_at": "2026-10-10T10:00:00+00:00", "notes": "Observed everyday price" },
+        { "price": 2600, "original_price": 2600, "observed_at": "2026-11-10T10:00:00+00:00", "notes": "Observed everyday price" },
+        { "price": 2600, "original_price": 2600, "observed_at": "2026-12-01T10:00:00+00:00", "notes": "Observed everyday price" }
+      ]
+    },
+    {
+      "product_id": "prod_kochi_runner_08",
+      "brand_id": "brand_kochi_loom",
+      "title": "Kasavu Handloom Table Runner",
+      "category": "Home Textiles",
+      "official_product_url": "https://kochispiceloom.in/products/kasavu-handloom-runner",
+      "official_image_url": "",
+      "currency": "INR",
+      "sku": "KSL-RUN-042",
+      "snapshot_filename": "expired_festive_shawl.html",
+      "historical_prices": [
+        { "price": 2400, "original_price": 2400, "observed_at": "2026-10-05T10:00:00+00:00", "notes": "Pre-festive price" },
+        { "price": 2400, "original_price": 2400, "observed_at": "2026-10-22T10:00:00+00:00", "notes": "Pre-festive price" },
+        { "price": 1920, "original_price": 2400, "observed_at": "2026-11-15T10:00:00+00:00", "notes": "Festive campaign" }
+      ]
+    }
+  ]
+}

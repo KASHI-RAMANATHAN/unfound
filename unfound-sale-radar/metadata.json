@@ -1,0 +1,6 @@
+{
+  "name": "UNFOUND Sale Radar",
+  "description": "Standalone discount discovery, price intelligence, and offer verification engine for UNFOUND Indian independent brands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

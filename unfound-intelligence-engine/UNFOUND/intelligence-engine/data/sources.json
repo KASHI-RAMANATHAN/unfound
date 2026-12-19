@@ -1,0 +1,102 @@
+{
+  "sources": [
+    {
+      "name": "UNFOUND Curated India Indie Seed (Batch 1)",
+      "url": "seed://unfound/india-indie-batch-1",
+      "source_type": "curated_seed",
+      "discovery_method": "curated_json",
+      "permission_notes": "Curated seed list of legitimate independent Indian brands across streetwear, fashion, jewellery, footwear/bags, beauty, and home lifestyle.",
+      "enabled": true,
+      "seed_brands": [
+        {
+          "name": "Jaywalking",
+          "official_website": "https://www.jaywalking.in/",
+          "category": "Streetwear"
+        },
+        {
+          "name": "Almost Gods",
+          "official_website": "https://almostgods.com/",
+          "category": "Streetwear"
+        },
+        {
+          "name": "BluOrng",
+          "official_website": "https://bluorng.com/",
+          "category": "Streetwear"
+        },
+        {
+          "name": "Huemn",
+          "official_website": "https://huemn.in/",
+          "category": "Fashion & Apparel"
+        },
+        {
+          "name": "NorBlack NorWhite",
+          "official_website": "https://norblacknorwhite.com/",
+          "category": "Fashion & Apparel"
+        },
+        {
+          "name": "Raw Mango",
+          "official_website": "https://rawmango.com/",
+          "category": "Fashion & Apparel"
+        },
+        {
+          "name": "Nappa Dori",
+          "official_website": "https://www.nappadori.com/",
+          "category": "Footwear & Bags"
+        },
+        {
+          "name": "Cord Studio",
+          "official_website": "https://www.cordstudio.in/",
+          "category": "Footwear & Bags"
+        },
+        {
+          "name": "Shutiq",
+          "official_website": "https://shutiq.com/",
+          "category": "Footwear & Bags"
+        },
+        {
+          "name": "Misho Designs",
+          "official_website": "https://www.mishodesigns.com/",
+          "category": "Jewellery & Accessories"
+        },
+        {
+          "name": "Olfa Originals",
+          "official_website": "https://olfaoriginals.com/",
+          "category": "Jewellery & Accessories"
+        },
+        {
+          "name": "Suhani Pittie",
+          "official_website": "https://suhanipittie.com/",
+          "category": "Jewellery & Accessories"
+        },
+        {
+          "name": "Ruby's Organics",
+          "official_website": "https://rubysorganics.in/",
+          "category": "Beauty & Skincare"
+        },
+        {
+          "name": "Nicobar",
+          "official_website": "https://www.nicobar.com/",
+          "category": "Home & Lifestyle"
+        },
+        {
+          "name": "Claymen",
+          "official_website": "https://claymen.in/",
+          "category": "Home & Lifestyle"
+        },
+        {
+          "name": "Freedom Tree",
+          "official_website": "https://freedomtree.in/",
+          "category": "Home & Lifestyle"
+        }
+      ]
+    },
+    {
+      "name": "Homegrown India Editorial RSS",
+      "url": "https://homegrown.co.in/feed",
+      "source_type": "publication",
+      "discovery_method": "rss_feed",
+      "permission_notes": "Public RSS feed; check robots.txt before fetching.",
+      "enabled": false
+    }
+  ]
+}

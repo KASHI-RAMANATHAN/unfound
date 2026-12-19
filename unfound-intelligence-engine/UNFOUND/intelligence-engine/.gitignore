@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.local
+
+# Local runtime data & exports (keep .gitkeep and sources.json)
+data/*.db
+data/*.db-journal
+data/*.sqlite
+data/exports/
+*.log
